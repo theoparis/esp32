@@ -1,0 +1,15 @@
+[binaries]
+c = ['xtensa-none-elf-gcc']
+ar = 'xtensa-none-elf-ar'
+as = 'xtensa-none-elf-as'
+nm = 'xtensa-none-elf-nm'
+strip = 'xtensa-none-elf-strip'
+
+[host_machine]
+system = 'unknown'
+cpu_family = 'xtensa'
+cpu = 'xtensa'
+endian = 'little'
+
+[properties]
+skip_sanity_check = true

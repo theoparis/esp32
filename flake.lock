@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "gccrs-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1775940995,
+        "narHash": "sha256-jEdRq645jPzAiJoXq9loBS4O5/z6h1IAWRlseSZntLQ=",
+        "owner": "Rust-GCC",
+        "repo": "gccrs",
+        "rev": "4b5342014c474e63ddba03ecebc2828e017d691f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Rust-GCC",
+        "repo": "gccrs",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1775973789,
+        "narHash": "sha256-Po+VIA9Nsr/w/XB1uB3Iq0RPRBi+hL+UTtpPh1O3X3Q=",
+        "owner": "tinted-software",
+        "repo": "nixpkgs",
+        "rev": "762985fe7fb791bc6811113c186dab0a4fc4dc52",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-software",
+        "ref": "push-zswqrrypmwym",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "gccrs-src": "gccrs-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
