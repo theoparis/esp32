@@ -1,1 +1,6 @@
-/target
+/target/
+/build/
+.cache/
+/subprojects/*
+!/subprojects/*.wrap
+!/subprojects/packagefiles

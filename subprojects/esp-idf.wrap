@@ -1,0 +1,5 @@
+[wrap-git]
+directory = esp-idf
+url = https://github.com/espressif/esp-idf.git
+revision = master
+patch_directory = esp-idf

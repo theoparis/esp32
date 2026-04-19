@@ -1,9 +1,9 @@
 [binaries]
-c = ['xtensa-none-elf-gcc']
-ar = 'xtensa-none-elf-ar'
-as = 'xtensa-none-elf-as'
-nm = 'xtensa-none-elf-nm'
-strip = 'xtensa-none-elf-strip'
+c = ['xtensa-esp32-none-elf-gcc']
+ar = 'xtensa-esp32-none-elf-ar'
+as = 'xtensa-esp32-none-elf-as'
+nm = 'xtensa-esp32-none-elf-nm'
+strip = 'xtensa-esp32-none-elf-strip'
 
 [host_machine]
 system = 'unknown'
