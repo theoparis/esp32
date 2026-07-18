@@ -1,8 +1,8 @@
 [binaries]
-c = ['xtensa-esp32-none-elf-gcc']
-ar = 'xtensa-esp32-none-elf-ar'
-as = 'xtensa-esp32-none-elf-as'
-nm = 'xtensa-esp32-none-elf-nm'
+c = ['xtensa-esp-elf-gcc']
+ar = 'xtensa-esp-elf-ar'
+as = 'xtensa-esp-elf-as'
+nm = 'xtensa-esp-elf-nm'
 strip = 'xtensa-esp32-none-elf-strip'
 
 [host_machine]

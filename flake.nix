@@ -43,6 +43,9 @@
               ninja
               flex
               bison
+              # pkgsXtensa.buildPackages.rustc
+              pkgsXtensa.buildPackages.gcc
+              pkgsXtensa.buildPackages.binutils
             ];
 
             buildInputs = [

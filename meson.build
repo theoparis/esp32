@@ -1,10 +1,12 @@
-project('esp32-project', 'c',
+project(
+  'esp32-project',
+  'c',
   version: '0.1',
   default_options: [
     'c_std=gnu11',
     'buildtype=minsize',
     'b_staticpic=false',
-  ]
+  ],
 )
 
 add_project_arguments('-mlongcalls', language: 'c')
@@ -16,7 +18,8 @@ esp_idf_dep = esp_idf_sub.get_variable('esp_idf_dep')
 # Linker script
 linker_script = meson.current_source_dir() / 'linker.ld'
 
-elf = executable('main.elf',
+elf = executable(
+  'main.elf',
   ['main.c'],
   dependencies: [esp_idf_dep],
   c_args: [
@@ -27,7 +30,6 @@ elf = executable('main.elf',
   link_args: [
     '-nostdlib',
     '-T' + linker_script,
-    '-lgcc',
     # Symbol stubs to satisfy the linker in this minimal environment
     '-Wl,--defsym=stdout=0',
     '-Wl,--defsym=esp_rom_printf=0',
@@ -74,14 +76,15 @@ elf = executable('main.elf',
     '-Wl,--defsym=rtc_io_number_get=0',
     '-Wl,--defsym=rtc_io_desc=0',
   ],
-  install: true
+  install: true,
 )
 
 # Post-processing to create binary
-objcopy = find_program('xtensa-esp32-none-elf-objcopy')
-custom_target('main.bin',
+objcopy = find_program('xtensa-esp-elf-objcopy')
+custom_target(
+  'main.bin',
   input: elf,
   output: 'main.bin',
   command: [objcopy, '-O', 'binary', '@INPUT@', '@OUTPUT@'],
-  build_by_default: true
+  build_by_default: true,
 )
